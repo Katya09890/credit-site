@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Основы кредита - Кредитная грамотность</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Навигация -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">
+                    <img src="images/logo.png" alt="Логотип">
+                </span>
+                <span class="logo-text">Лаборатория финансовых знаний</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="theory.html" class="active">Основы кредита</a></li>
+                <li><a href="games.html">Игры</a></li>
+                <li><a href="about.html">О проекте</a></li>
+            </ul>
+            <div class="mobile-menu-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Герой секция -->
+    <header class="theory-hero" style="background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);">
+        <div class="container">
+            <div class="theory-hero-content">
+                <div class="theory-breadcrumbs">
+                    <a href="index.html">Главная</a> / <span>Основы кредита</span>
+                </div>
+                <h1 class="theory-title">Всё о кредитах: просто и понятно</h1>
+                <p class="theory-subtitle">Разберитесь, как работают кредиты, какие они бывают и как не попасть в долговую ловушку</p>
+                <div class="theory-stats">
+                    <div class="theory-stat">
+                        <div class="stat-icon">📚</div>
+                        <div class="stat-content">
+                            <div class="stat-number">8</div>
+                            <div class="stat-label">Разделов</div>
+                        </div>
+                    </div>
+                    <div class="theory-stat">
+                        <div class="stat-icon">⏱️</div>
+                        <div class="stat-content">
+                            <div class="stat-number">30</div>
+                            <div class="stat-label">Минут чтения</div>
+                        </div>
+                    </div>
+                    <div class="theory-stat">
+                        <div class="stat-icon">🎯</div>
+                        <div class="stat-content">
+                            <div class="stat-number">100%</div>
+                            <div class="stat-label">Практическая польза</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="theory-page">
+        <div class="container">
+            <div class="theory-layout">
+                <!-- Боковое меню -->
+                <aside class="theory-sidebar">
+                    <div class="sidebar-sticky">
+                        <div class="sidebar-header">
+                            <h3>Содержание</h3>
+                            <div class="reading-progress">
+                                <div class="progress-text">Прогресс чтения</div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" id="reading-progress"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <nav class="sidebar-nav">
+                            <ul>
+                                <li><a href="#what-is-credit" class="nav-link active">💰 Что такое кредит?</a></li>
+                                <li><a href="#credit-terms" class="nav-link">🔑 Основные термины</a></li>
+                                <li><a href="#credit-types" class="nav-link">📋 Виды кредитов</a></li>
+                                <li><a href="#psk" class="nav-link">🧮 Полная стоимость кредита</a></li>
+                                <li><a href="#credit-history" class="nav-link">📜 Кредитная история</a></li>
+                                <li><a href="#problems" class="nav-link">⚠️ Просрочки и последствия</a></li>
+                                <li><a href="#solutions" class="nav-link">🆘 Что делать при трудностях</a></li>
+                                <li><a href="#tips" class="nav-link">💡 Советы заемщику</a></li>
+                            </ul>
+                        </nav>
+                    </div>
+                </aside>
+
+                <!-- Основной контент -->
+                <div class="theory-content">
+                    <div class="content-wrapper">
+
+                        <!-- 1. Что такое кредит -->
+                        <section id="what-is-credit" class="theory-section">
+                            <div class="section-header">
+                                <div class="section-icon">💰</div>
+                                <h2>Что такое кредит?</h2>
+                            </div>
+                            <div class="definition-card">
+                                <div class="definition-icon">💎</div>
+                                <div class="definition-content">
+                                    <p><strong>Кредит</strong> — это экономические отношения, при которых одна сторона (кредитор) передает другой стороне (заемщику) денежные средства, товары или вещи, а заемщик обязуется вернуть их в будущем и оплатить вознаграждение (проценты).</p>
+                                </div>
+                            </div>
+
+                            <div class="info-box important">
+                                <div class="info-header">
+                                    <div class="info-icon">🏦</div>
+                                    <h4>Кредитор и заемщик</h4>
+                                </div>
+                                <p><strong>Кредитор</strong> — банк или иная кредитная организация, имеющая лицензию.<br>
+                                <strong>Заемщик</strong> — физическое или юридическое лицо, которое получает деньги и несет обязательства по договору.</p>
+                            </div>
+
+                            <div class="principles-grid">
+                                <div class="principle-card">
+                                    <div class="principle-icon">💸</div>
+                                    <h4>Срочность</h4>
+                                    <p>Кредит дается на определенный срок, указанный в договоре</p>
+                                </div>
+                                <div class="principle-card">
+                                    <div class="principle-icon">📈</div>
+                                    <h4>Платность</h4>
+                                    <p>За пользование кредитом нужно платить проценты</p>
+                                </div>
+                                <div class="principle-card">
+                                    <div class="principle-icon">🔄</div>
+                                    <h4>Возвратность</h4>
+                                    <p>Кредит нужно обязательно вернуть в полном объеме</p>
+                                </div>
+                            </div>
+                        </section>
+
+                        <!-- 2. Основные термины -->
+                        <section id="credit-terms" class="theory-section">
+                            <div class="section-header">
+                                <div class="section-icon">🔑</div>
+                                <h2>Ключевые термины кредита</h2>
+                            </div>
+
+                            <div class="concepts-grid">
+                                <div class="concept-card">
+                                    <div class="concept-icon">📊</div>
+                                    <h4>Процентная ставка</h4>
+                                    <p>Плата за использование кредитных средств в % годовых</p>
+                                </div>
+                                <div class="concept-card">
+                                    <div class="concept-icon">📆</div>
+                                    <h4>Срок кредита</h4>
+                                    <p>Период, в течение которого заемщик обязан вернуть кредит</p>
+                                </div>
+                                <div class="concept-card">
+                                    <div class="concept-icon">📉</div>
+                                    <h4>График погашения</h4>
+                                    <p>Размер и даты периодических платежей</p>
+                                </div>
+                                <div class="concept-card">
+                                    <div class="concept-icon">🔐</div>
+                                    <h4>Залог</h4>
+                                    <p>Имущество, обеспечивающее возврат кредита</p>
+                                </div>
+                                <div class="concept-card">
+                                    <div class="concept-icon">📋</div>
+                                    <h4>Скоринг</h4>
+                                    <p>Метод оценки кредитоспособности заемщика</p>
+                                </div>
+                                <div class="concept-card">
+                                    <div class="concept-icon">💳</div>
+                                    <h4>Кредитный лимит</h4>
+                                    <p>Максимальная сумма, которую готов предоставить банк</p>
+                                </div>
+                                <div class="concept-card">
+                                    <div class="concept-icon">⚖️</div>
+                                    <h4>ПДН</h4>
+                                    <p>Показатель долговой нагрузки — отношение платежей к доходу</p>
+                                </div>
+                                <div class="concept-card">
+                                    <div class="concept-icon">📦</div>
+                                    <h4>Аннуитет</h4>
+                                    <p>Равные ежемесячные платежи на весь срок кредита</p>
+                                </div>
+                                <div class="concept-card">
+                                    <div class="concept-icon">🔄</div>
+                                    <h4>Дифференцированные платежи</h4>
+                                    <p>Платежи, которые уменьшаются к концу срока</p>
+                                </div>
+                            </div>
+                        </section>
+
+                        <!-- 3. Виды кредитов -->
+                        <section id="credit-types" class="theory-section">
+                            <div class="section-header">
+                                <div class="section-icon">📋</div>
+                                <h2>Виды кредитов</h2>
+                            </div>
+
+                            <div class="insurance-types-detailed">
+                                <div class="type-card-expanded">
+                                    <h3>🏦 Потребительский кредит</h3>
+                                    <p>Кредит на любые цели: покупку товаров, оплату услуг, ремонт и т.д.</p>
+                                    <ul>
+                                        <li>Сумма обычно до 1-3 млн рублей</li>
+                                        <li>Срок до 5-7 лет</li>
+                                        <li>Не требует залога (чаще всего)</li>
+                                    </ul>
+                                </div>
+
+                                <div class="type-card-expanded">
+                                    <h3>🏠 Ипотечный кредит</h3>
+                                    <p>Долгосрочный кредит на покупку недвижимости под залог этой недвижимости</p>
+                                    <ul>
+                                        <li>Сумма до 10-20 млн рублей</li>
+                                        <li>Срок до 30 лет</li>
+                                        <li>Низкая ставка (по сравнению с потребкредитами)</li>
+                                    </ul>
+                                </div>
+
+                                <div class="type-card-expanded">
+                                    <h3>🚗 Автокредит</h3>
+                                    <p>Целевой кредит на покупку автомобиля</p>
+                                    <ul>
+                                        <li>Сумма до 3-5 млн рублей</li>
+                                        <li>Срок до 5-7 лет</li>
+                                        <li>Автомобиль находится в залоге у банка</li>
+                                    </ul>
+                                </div>
+
+                                <div class="type-card-expanded">
+                                    <h3>💳 Кредитная карта</h3>
+                                    <p>Возобновляемая кредитная линия с льготным периодом</p>
+                                    <ul>
+                                        <li>Льготный период до 50-120 дней без процентов</li>
+                                        <li>Высокая ставка после льготного периода</li>
+                                        <li>Можно использовать многократно</li>
+                                    </ul>
+                                </div>
+
+                                <div class="type-card-expanded">
+                                    <h3>⚡ Микрозайм (МФО)</h3>
+                                    <p>Краткосрочный заем до зарплаты</p>
+                                    <ul>
+                                        <li>Небольшие суммы (до 30-50 тыс. рублей)</li>
+                                        <li>Очень высокие ставки (до 0.8-1% в день)</li>
+                                        <li>Быстрое оформление, но опасные условия</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </section>
+
+                        <!-- 4. Полная стоимость кредита -->
+                        <section id="psk" class="theory-section">
+                            <div class="section-header">
+                                <div class="section-icon">🧮</div>
+                                <h2>Полная стоимость кредита (ПСК)</h2>
+                            </div>
+
+                            <div class="info-box">
+                                <div class="info-header">
+                                    <div class="info-icon">📊</div>
+                                    <h4>Что входит в ПСК</h4>
+                                </div>
+                                <p><strong>ПСК</strong> — это сумма всех расходов заемщика: основной долг, проценты, страховки и комиссии, выраженная в процентах годовых. ПСК всегда выше заявленной ставки и указывается в квадратной рамке на первой странице договора.</p>
+                            </div>
+
+                            <div class="example-box">
+                                <h4>📌 Пример</h4>
+                                <p>Кредит 100 000 руб на 1 год под 12% годовых, со страховкой 5000 руб и комиссией за выдачу 1000 руб.</p>
+                                <p><strong>ПСК будет выше 12%</strong>, потому что включает все доп. расходы.</p>
+                            </div>
+
+                            <div class="principles-grid">
+                                <div class="principle-card">
+                                    <div class="principle-icon">📦</div>
+                                    <h4>Основной долг</h4>
+                                    <p>Сумма, которую взяли в кредит</p>
+                                </div>
+                                <div class="principle-card">
+                                    <div class="principle-icon">📈</div>
+                                    <h4>Проценты</h4>
+                                    <p>Плата за пользование деньгами</p>
+                                </div>
+                                <div class="principle-card">
+                                    <div class="principle-icon">🛡️</div>
+                                    <h4>Страховки и комиссии</h4>
+                                    <p>Все обязательные доп. платежи</p>
+                                </div>
+                            </div>
+                        </section>
+
+                        <!-- 5. Кредитная история -->
+                        <section id="credit-history" class="theory-section">
+                            <div class="section-header">
+                                <div class="section-icon">📜</div>
+                                <h2>Кредитная история</h2>
+                            </div>
+
+                            <div class="definition-card">
+                                <div class="definition-icon">📋</div>
+                                <div class="definition-content">
+                                    <p><strong>Кредитная история</strong> — это досье на заемщика, в котором собрана информация о его финансовом поведении: какие кредиты он оформлял, вовремя ли платил, были ли просрочки. Это репутация человека в глазах банков.</p>
+                                </div>
+                            </div>
+
+                            <div class="mistakes-grid">
+                                <div class="mistake-card danger">
+                                    <div class="mistake-header">
+                                        <div class="mistake-icon">❌</div>
+                                        <h4>Что портит историю</h4>
+                                    </div>
+                                    <ul>
+                                        <li>Просрочки платежей</li>
+                                        <li>Отказы в кредитах</li>
+                                        <li>Долги по налогам и алиментам</li>
+                                        <li>Судебные взыскания</li>
+                                    </ul>
+                                </div>
+                                <div class="mistake-card warning">
+                                    <div class="mistake-header">
+                                        <div class="mistake-icon">✅</div>
+                                        <h4>Что улучшает историю</h4>
+                                    </div>
+                                    <ul>
+                                        <li>Своевременные платежи</li>
+                                        <li>Аккуратное погашение кредитов</li>
+                                        <li>Наличие положительного опыта</li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <div class="info-box">
+                                <div class="info-header">
+                                    <div class="info-icon">🔍</div>
+                                    <h4>Как проверить кредитную историю</h4>
+                                </div>
+                                <p>Бесплатно 2 раза в год через Госуслуги или сайт ЦБ РФ.</p>
+                            </div>
+                        </section>
+
+                        <!-- 6. Просрочки и последствия -->
+                        <section id="problems" class="theory-section">
+                            <div class="section-header">
+                                <div class="section-icon">⚠️</div>
+                                <h2>Просрочки и последствия</h2>
+                            </div>
+
+                            <div class="mistakes-grid">
+                                <div class="mistake-card danger">
+                                    <div class="mistake-header">
+                                        <div class="mistake-icon">💰</div>
+                                        <h4>Финансовые санкции</h4>
+                                    </div>
+                                    <p><strong>Пени:</strong> начисляются ежедневно (обычно 0.1% от суммы)</p>
+                                    <p><strong>Штрафы:</strong> фиксированная сумма за факт просрочки</p>
+                                    <div class="solution">Размер неустойки не может превышать 20% годовых или 0.1% в день</div>
+                                </div>
+                                <div class="mistake-card warning">
+                                    <div class="mistake-header">
+                                        <div class="mistake-icon">📉</div>
+                                        <h4>Кредитная история</h4>
+                                    </div>
+                                    <p>Просрочки портят КИ, что затруднит получение новых кредитов</p>
+                                </div>
+                                <div class="mistake-card danger">
+                                    <div class="mistake-header">
+                                        <div class="mistake-icon">📞</div>
+                                        <h4>Звонки и коллекторы</h4>
+                                    </div>
+                                    <p>Банк может продать долг коллекторам</p>
+                                </div>
+                                <div class="mistake-card danger">
+                                    <div class="mistake-header">
+                                        <div class="mistake-icon">⚖️</div>
+                                        <h4>Досрочное погашение</h4>
+                                    </div>
+                                    <p>Банк может потребовать вернуть весь кредит сразу при длительных просрочках</p>
+                                </div>
+                            </div>
+
+                            <div class="info-box">
+                                <div class="info-header">
+                                    <div class="info-icon">⚖️</div>
+                                    <h4>Когда банк может требовать досрочного возврата</h4>
+                                </div>
+                                <ul>
+                                    <li>Просрочка 60+ дней в течение последних 180 дней</li>
+                                    <li>Ухудшение состояния залога</li>
+                                    <li>Нецелевое использование кредита</li>
+                                </ul>
+                            </div>
+                        </section>
+
+                        <!-- 7. Что делать при трудностях -->
+                        <section id="solutions" class="theory-section">
+                            <div class="section-header">
+                                <div class="section-icon">🆘</div>
+                                <h2>Что делать при финансовых трудностях</h2>
+                            </div>
+
+                            <div class="steps-guide">
+                                <div class="step-item">
+                                    <div class="step-number">1</div>
+                                    <div class="step-content">
+                                        <h4>Не прячьтесь от банка</h4>
+                                        <p>Сообщите о проблеме, предложите варианты решения</p>
+                                    </div>
+                                </div>
+                                <div class="step-item">
+                                    <div class="step-number">2</div>
+                                    <div class="step-content">
+                                        <h4>Реструктуризация</h4>
+                                        <p>Изменение условий кредита: увеличение срока, снижение платежа</p>
+                                    </div>
+                                </div>
+                                <div class="step-item">
+                                    <div class="step-number">3</div>
+                                    <div class="step-content">
+                                        <h4>Кредитные каникулы</h4>
+                                        <p>Временная отсрочка платежей (до 6 месяцев)</p>
+                                    </div>
+                                </div>
+                                <div class="step-item">
+                                    <div class="step-number">4</div>
+                                    <div class="step-content">
+                                        <h4>Рефинансирование</h4>
+                                        <p>Новый кредит на более выгодных условиях для погашения старых</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+
+                        <!-- 8. Советы заемщику -->
+                        <section id="tips" class="theory-section">
+                            <div class="section-header">
+                                <div class="section-icon">💡</div>
+                                <h2>Советы заемщику</h2>
+                            </div>
+
+                            <div class="steps-guide">
+                                <div class="step-item">
+                                    <div class="step-number">1</div>
+                                    <div class="step-content">
+                                        <h4>Рассчитайте свою кредитную нагрузку</h4>
+                                        <p>Платежи по кредитам не должны превышать 30-40% дохода</p>
+                                    </div>
+                                </div>
+                                <div class="step-item">
+                                    <div class="step-number">2</div>
+                                    <div class="step-content">
+                                        <h4>Всегда читайте договор</h4>
+                                        <p>Особенно раздел с ПСК и мелкими условиями</p>
+                                    </div>
+                                </div>
+                                <div class="step-item">
+                                    <div class="step-number">3</div>
+                                    <div class="step-content">
+                                        <h4>Сравнивайте предложения банков</h4>
+                                        <p>Не берите первый попавшийся кредит</p>
+                                    </div>
+                                </div>
+                                <div class="step-item">
+                                    <div class="step-number">4</div>
+                                    <div class="step-content">
+                                        <h4>Досрочное погашение</h4>
+                                        <p>Старайтесь гасить кредиты досрочно, это экономит на процентах</p>
+                                    </div>
+                                </div>
+                                <div class="step-item">
+                                    <div class="step-number">5</div>
+                                    <div class="step-content">
+                                        <h4>Проверяйте кредитную историю</h4>
+                                        <p>Хотя бы раз в год, чтобы не было ошибок</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+
+                        <!-- Заключение -->
+                        <div class="theory-summary">
+                            <h3>💎 Главные выводы</h3>
+                            <div class="summary-grid">
+                                <div class="summary-card">
+                                    <div class="summary-icon">💰</div>
+                                    <div class="summary-content">
+                                        <h4>Кредит — это платная услуга</h4>
+                                        <p>За пользование деньгами нужно платить проценты</p>
+                                    </div>
+                                </div>
+                                <div class="summary-card">
+                                    <div class="summary-icon">📊</div>
+                                    <div class="summary-content">
+                                        <h4>Смотрите на ПСК</h4>
+                                        <p>Реальная стоимость кредита всегда выше заявленной ставки</p>
+                                    </div>
+                                </div>
+                                <div class="summary-card">
+                                    <div class="summary-icon">📋</div>
+                                    <div class="summary-content">
+                                        <h4>Кредитная история важна</h4>
+                                        <p>Берегите её, она влияет на будущие кредиты</p>
+                                    </div>
+                                </div>
+                                <div class="summary-card">
+                                    <div class="summary-icon">🛡️</div>
+                                    <div class="summary-content">
+                                        <h4>Не берите кредиты на эмоциях</h4>
+                                        <p>Рассчитывайте свои силы заранее</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="summary-actions">
+                                <a href="games.html" class="btn btn-primary btn-large">
+                                    <span class="btn-icon">🎮</span>
+                                    Проверить знания в играх
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <p class="footer-description" style="font-size: 20px; font-weight: bold;">
+                        Лаборатория финансовых знаний
+                    </p>
+                    <p class="footer-description">
+                        Образовательный проект по кредитной грамотности
+                    </p>
+                </div>
+                <div class="footer-section">
+                    <h4>Навигация</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="theory.html">Основы кредита</a></li>
+                        <li><a href="games.html">Игры</a></li>
+                        <li><a href="about.html">О проекте</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Игры</h4>
+                    <ul class="footer-links">
+                        <li><a href="games.html">Кредитный квиз</a></li>
+                        <li><a href="games.html">Кредитный словарь</a></li>
+                        <li><a href="games.html">Симулятор решений</a></li>
+                        <li><a href="games.html">Планировщик кредита</a></li>
+                        <li><a href="games.html">Кредитные ребусы</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Кредитная грамотность. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/theory.js"></script>
+</body>
+</html>
